@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-012541-C75C-CommonPairOrExpandedPentagonInEveryTripleSystem",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "7e44707854fddf6a4cc2d9443b8697ea198b963f7e72ee0166c42f1da5494ba2",
+      "source": {
+        "revision": "b5e8a4cf28143bb672294f4fc7fe35e9b2cf6ff2",
+        "path": "README.md",
+        "sha256": "a9440f129d4480ad5d015027de7e8dee281d892d574eb2e1cd9da9b45f94fb04",
+        "authors": [
+          "Paul Erdős",
+          "Fred Galvin",
+          "András Hajnal"
+        ],
+        "locator": "Paul Erdős, Fred Galvin and András Hajnal, On set-systems having large chromatic number and not containing prescribed subsystems, Infinite and Finite Sets, vol. I, pp. 425–513 (1975). Problem 10.A, printed p. 499, scan p. 75. Definition 11.3 and Diagram 6, printed p. 475, give both configurations.",
+        "prior_credit": "The original paper records separate omissions. Komjáth gives a relative-consistency result for simultaneous omission."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does every triple system of uncountable chromatic number contain at least one of $\\mathcal T_0$ and $\\mathcal T_8$?",
+          "title": "A common pair or an expanded pentagon in uncountably chromatic triple systems",
+          "value": "The target records whether a single uncountably chromatic host can omit both of the specific configurations."
+        },
+        "zh": {
+          "statement": "每个色数不可数的三元组系是否都至少包含 $\\mathcal T_0$ 和 $\\mathcal T_8$ 中的一种？",
+          "title": "色数不可数的三元组系中的共对超边或扩张五环",
+          "value": "该目标判定能否用同一个色数不可数的超图同时避开这两个指定构形。"
+        }
+      }
+    }
+  }
 }
